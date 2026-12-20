@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "uf": {
+      "command": "node",
+      "args": [
+        "-e",
+        "const fs=require('node:fs');const os=require('node:os');const path=require('node:path');const {pathToFileURL}=require('node:url');const home=process.env.USERPROFILE||process.env.HOME||os.homedir();const candidates=[process.env.UNITFLOW_MPROTO_PLUGIN_ROOT,process.env.ANTIGRAVITY_PLUGIN_ROOT,path.join(process.cwd(),'.agents','plugins','unitflow-mproto'),path.join(process.cwd(),'_agents','plugins','unitflow-mproto'),path.join(home,'.gemini','config','plugins','unitflow-mproto'),path.join(home,'.gemini','antigravity-cli','plugins','unitflow-mproto')].filter(Boolean);const root=candidates.find(c=>fs.existsSync(path.join(c,'bin','launch-mcp-unitflow.mjs')));if(!root){console.error('[unitflow-mproto] Launcher not found. Checked: '+candidates.join('; '));process.exit(1);}import(pathToFileURL(path.join(root,'bin','launch-mcp-unitflow.mjs')).href).catch(err=>{console.error(err);process.exit(1);});"
+      ]
+    }
+  }
+}

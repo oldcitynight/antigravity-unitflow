@@ -1,0 +1,12 @@
+{
+  "name": "unitflow-mproto",
+  "displayName": "UnitFlow M-Proto",
+  "version": "0.1.0-rc1",
+  "description": "Self-contained, evidence-verified multi-role UnitFlow M-Proto v4.8 workflows for Antigravity CLI using bwrap/Docker-confined MCP sandboxes, monotonic lease fencing, blind-first auditing, recoverable gates, safe sandbox GC, and certified controlled export.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Start a core-unified UnitFlow M-Proto workflow on this repository to plan, implement, independently audit, and export a verified fix",
+    "Recover an interrupted UnitFlow M-Proto workflow by workflowId, inspect its status and available roles, and resume safely",
+    "Clean up old terminal UnitFlow sandboxes safely using unitflow_cleanup while retaining audit trails"
+  ]
+}

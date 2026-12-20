@@ -1,0 +1,413 @@
+[
+  {
+    "slot": 0,
+    "packageVersion": "0.1.0-rc20",
+    "lineId": "antigravity-1.6",
+    "client": "antigravity",
+    "versionScheme": "semver",
+    "range": ">=1.6.0 <1.7.0",
+    "minimum": "1.6.0",
+    "verified": "1.6.1",
+    "era": "agent-plugins-1.1",
+    "manifestSpec": "1.1.0",
+    "mcpServerKey": "uf",
+    "mcpProtocolVersions": [
+      "2026-07-28",
+      "2025-11-25",
+      "2025-06-18",
+      "2025-03-26",
+      "2024-11-05"
+    ],
+    "defaultMcpProtocol": "2025-11-25",
+    "legacyTextOnly": false,
+    "features": {
+      "agentView": true,
+      "agentPlugins110": true,
+      "portableHooksJson": true,
+      "mdmAdminSettings": true,
+      "acpHttpMcp": true,
+      "acpLazyMcp": true,
+      "mcpPrefix64Gate": true,
+      "pluginRootEnv": true,
+      "extensionsNamespace": true,
+      "configureMcpUi": true,
+      "pluginMarketplace": true,
+      "subagentMcpInheritance": true,
+      "agentMarkdownFrontmatter": true
+    },
+    "platforms": [
+      "linux",
+      "darwin",
+      "win32"
+    ],
+    "notes": "Antigravity 1.6.x (verified live via agy 1.6.1): Agent View workspace, Agent Plugins 1.1.0 portable hooks, short `uf` MCP prefix."
+  },
+  {
+    "slot": 1,
+    "packageVersion": "0.1.0-rc21",
+    "lineId": "antigravity-1.5-late",
+    "client": "antigravity",
+    "versionScheme": "semver",
+    "range": ">=1.5.25 <1.6.0",
+    "minimum": "1.5.25",
+    "verified": "1.5.32",
+    "era": "acp-governance",
+    "manifestSpec": "1.0.0",
+    "mcpServerKey": "uf",
+    "mcpProtocolVersions": [
+      "2025-11-25",
+      "2025-06-18",
+      "2025-03-26",
+      "2024-11-05"
+    ],
+    "defaultMcpProtocol": "2025-11-25",
+    "legacyTextOnly": false,
+    "features": {
+      "agentView": false,
+      "agentPlugins110": false,
+      "portableHooksJson": false,
+      "mdmAdminSettings": true,
+      "acpHttpMcp": true,
+      "acpLazyMcp": true,
+      "mcpPrefix64Gate": true,
+      "pluginRootEnv": true,
+      "extensionsNamespace": true,
+      "configureMcpUi": true,
+      "pluginMarketplace": true,
+      "subagentMcpInheritance": true,
+      "agentMarkdownFrontmatter": true
+    },
+    "platforms": [
+      "linux",
+      "darwin",
+      "win32"
+    ],
+    "notes": "Antigravity 1.5.25-1.5.32: MDM admin_settings.json governance, 64-char MCP tool prefix validation (`uf`), agy acp lazy HTTP MCP, 0600 mcp_config.json."
+  },
+  {
+    "slot": 2,
+    "packageVersion": "0.1.0-rc22",
+    "lineId": "antigravity-1.5-mid",
+    "client": "antigravity",
+    "versionScheme": "semver",
+    "range": ">=1.5.14 <1.5.25",
+    "minimum": "1.5.14",
+    "verified": "1.5.24",
+    "era": "hooks-v2-hardened",
+    "manifestSpec": "1.0.0",
+    "mcpServerKey": "uf",
+    "mcpProtocolVersions": [
+      "2025-11-25",
+      "2025-06-18",
+      "2025-03-26",
+      "2024-11-05"
+    ],
+    "defaultMcpProtocol": "2025-06-18",
+    "legacyTextOnly": false,
+    "features": {
+      "agentView": false,
+      "agentPlugins110": false,
+      "portableHooksJson": false,
+      "mdmAdminSettings": false,
+      "acpHttpMcp": false,
+      "acpLazyMcp": false,
+      "mcpPrefix64Gate": false,
+      "pluginRootEnv": true,
+      "extensionsNamespace": true,
+      "configureMcpUi": true,
+      "pluginMarketplace": true,
+      "subagentMcpInheritance": true,
+      "agentMarkdownFrontmatter": true
+    },
+    "platforms": [
+      "linux",
+      "darwin",
+      "win32"
+    ],
+    "notes": "Antigravity 1.5.14-1.5.24: stateless HTTP MCP elicitation fix, PostToolUse overwriteResult, non-UNC path enforcement on Windows."
+  },
+  {
+    "slot": 3,
+    "packageVersion": "0.1.0-rc23",
+    "lineId": "antigravity-1.5-controls",
+    "client": "antigravity",
+    "versionScheme": "semver",
+    "range": ">=1.5.6 <1.5.14",
+    "minimum": "1.5.6",
+    "verified": "1.5.13",
+    "era": "plugin-controls",
+    "manifestSpec": "1.0.0",
+    "mcpServerKey": "uf",
+    "mcpProtocolVersions": [
+      "2025-06-18",
+      "2025-03-26",
+      "2024-11-05"
+    ],
+    "defaultMcpProtocol": "2025-06-18",
+    "legacyTextOnly": false,
+    "features": {
+      "agentView": false,
+      "agentPlugins110": false,
+      "portableHooksJson": false,
+      "mdmAdminSettings": false,
+      "acpHttpMcp": false,
+      "acpLazyMcp": false,
+      "mcpPrefix64Gate": false,
+      "pluginRootEnv": true,
+      "extensionsNamespace": true,
+      "configureMcpUi": true,
+      "pluginMarketplace": true,
+      "subagentMcpInheritance": true,
+      "agentMarkdownFrontmatter": true
+    },
+    "platforms": [
+      "linux",
+      "darwin",
+      "win32"
+    ],
+    "notes": "Antigravity 1.5.6-1.5.13: pluginControls admin settings, UTF-8 BOM-safe plugin.json, relative hook path validation, same-origin HTTP MCP headers."
+  },
+  {
+    "slot": 4,
+    "packageVersion": "0.1.0-rc24",
+    "lineId": "antigravity-1.5-early",
+    "client": "antigravity",
+    "versionScheme": "semver",
+    "range": ">=1.5.0 <1.5.6",
+    "minimum": "1.5.0",
+    "verified": "1.5.5",
+    "era": "plugin-root-env",
+    "manifestSpec": "1.0.0",
+    "mcpServerKey": "uf",
+    "mcpProtocolVersions": [
+      "2025-06-18",
+      "2025-03-26",
+      "2024-11-05"
+    ],
+    "defaultMcpProtocol": "2025-06-18",
+    "legacyTextOnly": false,
+    "features": {
+      "agentView": false,
+      "agentPlugins110": false,
+      "portableHooksJson": false,
+      "mdmAdminSettings": false,
+      "acpHttpMcp": false,
+      "acpLazyMcp": false,
+      "mcpPrefix64Gate": false,
+      "pluginRootEnv": true,
+      "extensionsNamespace": true,
+      "configureMcpUi": true,
+      "pluginMarketplace": true,
+      "subagentMcpInheritance": true,
+      "agentMarkdownFrontmatter": true
+    },
+    "platforms": [
+      "linux",
+      "darwin",
+      "win32"
+    ],
+    "notes": "Antigravity 1.5.0-1.5.5: PLUGIN_ROOT/PLUGIN_DATA env vars in hooks, extensions['com.google.antigravity'] tolerance, Windows stdio orphan cleanup."
+  },
+  {
+    "slot": 5,
+    "packageVersion": "0.1.0-rc25",
+    "lineId": "antigravity-1.4-late",
+    "client": "antigravity",
+    "versionScheme": "semver",
+    "range": ">=1.4.6 <1.5.0",
+    "minimum": "1.4.6",
+    "verified": "1.4.12",
+    "era": "mcp-configure-ui",
+    "manifestSpec": "1.0.0",
+    "mcpServerKey": "uf",
+    "mcpProtocolVersions": [
+      "2025-06-18",
+      "2025-03-26",
+      "2024-11-05"
+    ],
+    "defaultMcpProtocol": "2025-06-18",
+    "legacyTextOnly": false,
+    "features": {
+      "agentView": false,
+      "agentPlugins110": false,
+      "portableHooksJson": false,
+      "mdmAdminSettings": false,
+      "acpHttpMcp": false,
+      "acpLazyMcp": false,
+      "mcpPrefix64Gate": false,
+      "pluginRootEnv": false,
+      "extensionsNamespace": false,
+      "configureMcpUi": true,
+      "pluginMarketplace": true,
+      "subagentMcpInheritance": true,
+      "agentMarkdownFrontmatter": true
+    },
+    "platforms": [
+      "linux",
+      "darwin",
+      "win32"
+    ],
+    "notes": "Antigravity 1.4.6-1.4.12: Configure MCP servers UI, kebab-case name/logo/author validation, 10 KB inline lazy MCP output, pre-PLUGIN_ROOT inline bootstrap."
+  },
+  {
+    "slot": 6,
+    "packageVersion": "0.1.0-rc26",
+    "lineId": "antigravity-1.4-early",
+    "client": "antigravity",
+    "versionScheme": "semver",
+    "range": ">=1.4.0 <1.4.6",
+    "minimum": "1.4.0",
+    "verified": "1.4.5",
+    "era": "multi-agent-orchestration",
+    "manifestSpec": "1.0.0",
+    "mcpServerKey": "uf",
+    "mcpProtocolVersions": [
+      "2025-06-18",
+      "2025-03-26",
+      "2024-11-05"
+    ],
+    "defaultMcpProtocol": "2025-06-18",
+    "legacyTextOnly": false,
+    "features": {
+      "agentView": false,
+      "agentPlugins110": false,
+      "portableHooksJson": false,
+      "mdmAdminSettings": false,
+      "acpHttpMcp": false,
+      "acpLazyMcp": false,
+      "mcpPrefix64Gate": false,
+      "pluginRootEnv": false,
+      "extensionsNamespace": false,
+      "configureMcpUi": false,
+      "pluginMarketplace": true,
+      "subagentMcpInheritance": true,
+      "agentMarkdownFrontmatter": true
+    },
+    "platforms": [
+      "linux",
+      "darwin",
+      "win32"
+    ],
+    "notes": "Antigravity 1.4.0-1.4.5: multi-agent orchestration baseline, 4 KB lazy MCP inline threshold, inline Node bootstrap without PLUGIN_ROOT assumption."
+  },
+  {
+    "slot": 7,
+    "packageVersion": "0.1.0-rc27",
+    "lineId": "antigravity-1.3",
+    "client": "antigravity",
+    "versionScheme": "semver",
+    "range": ">=1.3.0 <1.4.0",
+    "minimum": "1.3.0",
+    "verified": "1.3.6",
+    "era": "plugin-marketplace-v1",
+    "manifestSpec": "1.0.0",
+    "mcpServerKey": "uf",
+    "mcpProtocolVersions": [
+      "2025-06-18",
+      "2025-03-26",
+      "2024-11-05"
+    ],
+    "defaultMcpProtocol": "2025-03-26",
+    "legacyTextOnly": false,
+    "features": {
+      "agentView": false,
+      "agentPlugins110": false,
+      "portableHooksJson": false,
+      "mdmAdminSettings": false,
+      "acpHttpMcp": false,
+      "acpLazyMcp": false,
+      "mcpPrefix64Gate": false,
+      "pluginRootEnv": false,
+      "extensionsNamespace": false,
+      "configureMcpUi": false,
+      "pluginMarketplace": true,
+      "subagentMcpInheritance": true,
+      "agentMarkdownFrontmatter": true
+    },
+    "platforms": [
+      "linux",
+      "darwin",
+      "win32"
+    ],
+    "notes": "Antigravity 1.3.0-1.3.6: initial /plugin Marketplace bundle spec (core plugin.json + mcp_config.json + skills/ + agents/ + rules/)."
+  },
+  {
+    "slot": 8,
+    "packageVersion": "0.1.0-rc28",
+    "lineId": "antigravity-1.2",
+    "client": "antigravity",
+    "versionScheme": "semver",
+    "range": ">=1.2.0 <1.3.0",
+    "minimum": "1.2.0",
+    "verified": "1.2.17",
+    "era": "subagent-mcp-inheritance",
+    "manifestSpec": "0.9.0",
+    "mcpServerKey": "uf",
+    "mcpProtocolVersions": [
+      "2025-03-26",
+      "2024-11-05"
+    ],
+    "defaultMcpProtocol": "2025-03-26",
+    "legacyTextOnly": false,
+    "features": {
+      "agentView": false,
+      "agentPlugins110": false,
+      "portableHooksJson": false,
+      "mdmAdminSettings": false,
+      "acpHttpMcp": false,
+      "acpLazyMcp": false,
+      "mcpPrefix64Gate": false,
+      "pluginRootEnv": false,
+      "extensionsNamespace": false,
+      "configureMcpUi": false,
+      "pluginMarketplace": false,
+      "subagentMcpInheritance": true,
+      "agentMarkdownFrontmatter": true
+    },
+    "platforms": [
+      "linux",
+      "darwin",
+      "win32"
+    ],
+    "notes": "Antigravity 1.2.0-1.2.17: subagent parent MCP inheritance (1.2.3), /skills reload (1.2.4), structured AGY_ERROR exit 3 (1.2.6), manual ~/.gemini/config/plugins drop-in."
+  },
+  {
+    "slot": 9,
+    "packageVersion": "0.1.0-rc29",
+    "lineId": "antigravity-1.0-1.1",
+    "client": "antigravity",
+    "versionScheme": "semver",
+    "range": ">=1.0.0 <1.2.0",
+    "minimum": "1.0.0",
+    "verified": "1.1.28",
+    "era": "initial-ga-legacy-mcp",
+    "manifestSpec": "0.8.0",
+    "mcpServerKey": "uf",
+    "mcpProtocolVersions": [
+      "2024-11-05"
+    ],
+    "defaultMcpProtocol": "2024-11-05",
+    "legacyTextOnly": true,
+    "features": {
+      "agentView": false,
+      "agentPlugins110": false,
+      "portableHooksJson": false,
+      "mdmAdminSettings": false,
+      "acpHttpMcp": false,
+      "acpLazyMcp": false,
+      "mcpPrefix64Gate": false,
+      "pluginRootEnv": false,
+      "extensionsNamespace": false,
+      "configureMcpUi": false,
+      "pluginMarketplace": false,
+      "subagentMcpInheritance": false,
+      "agentMarkdownFrontmatter": true
+    },
+    "platforms": [
+      "linux",
+      "darwin",
+      "win32"
+    ],
+    "notes": "Antigravity 1.0.0-1.1.28: initial GA CLI through agent.md frontmatter (1.1.6); strict legacy stdio MCP 2024-11-05 + text-only CallToolResult compatibility."
+  }
+]
